@@ -1,4 +1,5 @@
 const calculation = (ca) => {
- return ca * 10;
+  const square = ca;
+  return ca * square;
 }
 console.log(calculation(10));
